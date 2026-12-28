@@ -11,6 +11,10 @@ EstudioLocal es una web que se abre en tu ordenador y maneja [ComfyUI](https://g
 
 > **En desarrollo.** La instalación y la web están probadas en Windows. Las 147 recetas de la Colección están revisadas, pero todavía no se han estrenado en una gráfica. Linux y Mac están en pruebas. NeuTTS Mini está en **BETA**: se instala desde el Catálogo, pero falta probarlo con su modelo real.
 
+## Para qué está pensado
+
+Para crear fotos, vídeos y voces con IA en tu propio PC sin tener que dominar ComfyUI antes. Está hecho para creadores, pequeños negocios y cualquiera que prefiera tener sus archivos en casa.
+
 ## Qué puedes hacer
 
 | | |
@@ -69,6 +73,12 @@ Get-FileHash .\Instalar_EstudioLocal-v0.24.2.exe -Algorithm SHA256
 ```
 
 El resultado tiene que coincidir con el archivo `.sha256` que está junto a la descarga.
+
+## Cómo se creó
+
+ComfyUI es muy potente, pero aprenderlo desde cero cuesta. Y cuando buscas resultados de alta calidad, los flujos de trabajo se vuelven muy densos: decenas de nodos, modelos y ajustes que hay que entender y afinar uno a uno.
+
+EstudioLocal nació en JJ Studio para quitar esa barrera. Cada flujo se convierte en un botón con solo las opciones que importan, y así es más fácil probar, comparar y repetir con distintos modelos hasta dar con el resultado que buscas. Después llegaron las voces, los avatares, los documentos y un catálogo que lo instala todo.
 
 ## Créditos y licencia
 
