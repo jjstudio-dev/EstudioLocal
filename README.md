@@ -9,7 +9,7 @@
 
 EstudioLocal es una web que se abre en tu ordenador y maneja [ComfyUI](https://github.com/comfyanonymous/ComfyUI) por ti. Cada tarea es una **receta**: eliges una, escribes lo que quieres o subes tu foto y pulsas **Generar**. No hay que montar nodos ni pagar por imagen.
 
-> **En desarrollo.** La instalación y la web están probadas en Windows. Las 147 recetas de la Colección están revisadas, pero todavía no se han estrenado en una gráfica. Linux y Mac están en pruebas. NeuTTS Mini está en **BETA**: se instala desde el Catálogo, pero falta probarlo con su modelo real.
+> **En constante mejora.** La instalación y la web están probadas en Windows. Las 147 recetas de la Colección están revisadas, pero todavía no se han estrenado en una gráfica. NeuTTS Mini está en **BETA**: se instala desde el Catálogo, pero falta probarlo con su modelo real. [¿Quieres ayudar?](#ayuda-a-mejorarlo)
 
 ## Para qué está pensado
 
@@ -41,17 +41,22 @@ También puedes:
 El instalador no está firmado, así que Windows puede avisar de «editor desconocido». Puedes [comprobar la descarga](#comprobar-la-descarga) antes de abrirlo.
 
 <details>
-<summary><b>Sin instalador, Linux y Mac</b></summary>
+<summary><b>Sin instalador y Linux</b></summary>
 
 Descarga `EstudioLocal-v0.24.2.zip`, descomprímelo y abre:
 
 - **Windows:** `Estudio.exe`
-- **Linux con NVIDIA (en pruebas):** `sh Abrir_Estudio.sh`
-- **Mac con chip M (en pruebas):** `Abrir_Estudio.command`
+- **Linux con NVIDIA (en desarrollo, todavía puede fallar):** `sh Abrir_Estudio.sh`
 
 </details>
 
 ## Qué equipo necesitas
+
+| Sistema | Estado |
+| --- | --- |
+| **Windows** 10 y 11 de 64 bits | ✅ Probado |
+| **Linux** de 64 bits con NVIDIA | 🛠️ En desarrollo |
+| **Mac** | ❌ Aún no soportado |
 
 | Para | Hace falta |
 | --- | --- |
@@ -79,6 +84,10 @@ El resultado tiene que coincidir con el archivo `.sha256` que está junto a la d
 ComfyUI es muy potente, pero aprenderlo desde cero cuesta. Y cuando buscas resultados de alta calidad, los flujos de trabajo se vuelven muy densos: decenas de nodos, modelos y ajustes que hay que entender y afinar uno a uno.
 
 EstudioLocal nació en JJ Studio para quitar esa barrera. Cada flujo se convierte en un botón con solo las opciones que importan, y así es más fácil probar, comparar y repetir con distintos modelos hasta dar con el resultado que buscas. Después llegaron las voces, los avatares, los documentos y un catálogo que lo instala todo.
+
+## Ayuda a mejorarlo
+
+EstudioLocal está en constante mejora. Si lo pruebas y tienes algo que aportar, eres libre de ayudar: cuenta un fallo, una idea o una receta que te funcione en [Issues](https://github.com/jjstudio-dev/EstudioLocal/issues). Si es un fallo, di qué sistema y qué gráfica tienes. No subas fotos ni datos privados: lo que escribas allí es público.
 
 ## Créditos y licencia
 
