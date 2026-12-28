@@ -9,7 +9,7 @@
 
 EstudioLocal es una web que se abre en tu ordenador y maneja [ComfyUI](https://github.com/comfyanonymous/ComfyUI) por ti. Cada tarea es una **receta**: eliges una, escribes lo que quieres o subes tu foto y pulsas **Generar**. No hay que montar nodos ni pagar por imagen.
 
-> **En constante mejora.** La instalación y la web están probadas en Windows. Las 147 recetas de la Colección están revisadas, pero todavía no se han estrenado en una gráfica. NeuTTS Mini está en **BETA**: se instala desde el Catálogo, pero falta probarlo con su modelo real. [¿Quieres ayudar?](#ayuda-a-mejorarlo)
+> **En constante mejora.** La instalación y la web están probadas en Windows. Linux y Mac van en **BETA**: se instalan y encienden ComfyUI, pero falta probar Linux con gráfica NVIDIA y crear fotos o vídeos en Mac. Las 147 recetas de la Colección están revisadas, pero todavía no se han estrenado en una gráfica. NeuTTS Mini está en **BETA**: se instala desde el Catálogo, pero falta probarlo con su modelo real. [¿Quieres ayudar?](#ayuda-a-mejorarlo)
 
 ## Para qué está pensado
 
@@ -34,19 +34,20 @@ También puedes:
 
 ## Instalar
 
-1. Descarga `Instalar_EstudioLocal-v0.24.2.exe` desde [Releases](https://github.com/jjstudio-dev/EstudioLocal/releases/latest) y ábrelo.
+1. Descarga `Instalar_EstudioLocal-v0.24.3.exe` desde [Releases](https://github.com/jjstudio-dev/EstudioLocal/releases/latest) y ábrelo.
 2. Elige una carpeta con ruta corta y espacio libre, por ejemplo `D:\EstudioLocal`.
 3. Abre EstudioLocal desde el menú Inicio y ve a **Catálogo → Para empezar → Instalar todo**. Desmarca lo que no quieras: completo ocupa unos 95 GB.
 
 El instalador no está firmado, así que Windows puede avisar de «editor desconocido». Puedes [comprobar la descarga](#comprobar-la-descarga) antes de abrirlo.
 
 <details>
-<summary><b>Sin instalador y Linux</b></summary>
+<summary><b>Linux y Mac (BETA), o Windows sin instalador</b></summary>
 
-Descarga `EstudioLocal-v0.24.2.zip`, descomprímelo y abre:
+Descomprime el archivo de tu sistema y ábrelo:
 
-- **Windows:** `Estudio.exe`
-- **Linux con NVIDIA (en desarrollo, todavía puede fallar):** `sh Abrir_Estudio.sh`
+- **Linux (BETA):** `EstudioLocal-v0.24.3-Linux-Mac-BETA.zip`. Abre un terminal en la carpeta y escribe `sh Abrir_Estudio.sh`.
+- **Mac (BETA):** `EstudioLocal-v0.24.3-Linux-Mac-BETA.zip`. Doble clic en `Abrir_Estudio.command`. La primera vez el Mac lo bloquea: ve a Ajustes del Sistema → Privacidad y seguridad y pulsa «Abrir igualmente». El entrenador de avatares y «Avatar que habla» necesitan NVIDIA y no funcionan en Mac.
+- **Windows sin instalador:** `EstudioLocal-v0.24.3-Windows.zip`. Abre `Estudio.exe`.
 
 </details>
 
@@ -55,8 +56,8 @@ Descarga `EstudioLocal-v0.24.2.zip`, descomprímelo y abre:
 | Sistema | Estado |
 | --- | --- |
 | **Windows** 10 y 11 de 64 bits | ✅ Probado |
-| **Linux** de 64 bits con NVIDIA | 🛠️ En desarrollo |
-| **Mac** | ❌ Aún no soportado |
+| **Linux** de 64 bits con NVIDIA | 🛠️ En desarrollo · **BETA** |
+| **Mac** con chip M y macOS 15 | 🛠️ En desarrollo · **BETA** |
 
 | Para | Hace falta |
 | --- | --- |
@@ -74,7 +75,7 @@ Para resúmenes y guiones puedes elegir una IA de fuera (Gemini, Claude, OpenAI�
 ## Comprobar la descarga
 
 ```powershell
-Get-FileHash .\Instalar_EstudioLocal-v0.24.2.exe -Algorithm SHA256
+Get-FileHash .\Instalar_EstudioLocal-v0.24.3.exe -Algorithm SHA256
 ```
 
 El resultado tiene que coincidir con el archivo `.sha256` que está junto a la descarga.
